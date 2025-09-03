@@ -2,138 +2,167 @@
 <html lang="pt-br">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <title>Empresa Social</title>
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tênis Rosa</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      background-color: #fff5f8;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    header {
+      background-color: #ffebf2;
+    }
+
+    .nav-link {
+      color: #d63384 !important;
+      font-weight: 500;
+    }
+
+    .btn-pink {
+      background-color: #ff80ab;
+      border: none;
+      color: white;
+    }
+
+    .btn-pink:hover {
+      background-color: #ff4d88;
+      color: #fff;
+    }
+
+    .inicio-fundo {
+      background: linear-gradient(135deg, #ffb6c1, #ffd1dc);
+      border-radius: 25px;
+      padding: 40px;
+      box-shadow: 0px 8px 20px rgba(255, 105, 180, 0.2);
+    }
+
+    .fundo-galeria {
+      background: #ffe4ec;
+      border-radius: 20px;
+    }
+
+    footer {
+      background-color: #ffebf2;
+      color: #d63384;
+    }
+
+    .formulario {
+      background: #fff0f6;
+      padding: 30px;
+      box-shadow: 0px 8px 20px rgba(255, 105, 180, 0.15);
+    }
+
+    h1,
+    h2 {
+      color: #d63384;
+    }
+  </style>
 </head>
 
 <body>
-    <header class=" p-5">
+  <header class="p-4">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="img/logo12.png" class="nav-img" alt="Logo Tênis Rosa" width="150" loading="lazy">
+      <ul class="nav mt-2">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Coleção</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
 
-        <nav class="container d-flex justify-content-between align-items-center" >
-            <img src="img/logo-390-190.png" class="nav-img " loading="lazy">
-            <ul class="nav mt-5">
-                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
-                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
-                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
-            </ul>
+  <main class="container my-5">
 
-            <div id="acessibilidade" class="menu-acessibilidade"> 
-                <button id="botao-acessibilidade" class="btn btn-primary fw-bold rotacao-botao" aria-expanded="false">acessibilidade</button>
-                <div id="opcoes-acessibilidade" class="opcoes-acessibilidade apresenta-lista">
-                    <button id="aumentar-fonte" class="btn btn-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
-                    <button id="diminuir-fonte" class="btn btn-primary fw-bold" aria-label="diminuir o tamanho da fonte">A-</button>
-                    <button id="alterna-contraste" class="btn btn-primary fw-bold" aria-label="Alterna o contraste de cores"> <i class="bi bi-shadows"></i></button>         
-                </div>
+    <!-- Início -->
+    <section id="inicio" class="my-5">
+      <div class="inicio-fundo d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <div class="esquerda-conteudo text-center text-md-start">
+          <h1 class="display-4 fw-bold">Estilo que combina com você</h1>
+          <p class="lead">Tênis modernos, confortáveis e com aquele toque rosinha 💖</p>
+          <a href="#colecao" class="btn btn-pink btn-lg fw-semibold">Ver coleção</a>
+        </div>
+        <img src="img/tenis 1.webp" alt="Tênis rosa estiloso" class="img-fluid rounded-4 mt-4 mt-md-0" width="420"
+          loading="lazy">
+      </div>
+    </section>
+
+    <!-- Proposta -->
+    <section id="empresasocial" class="my-5 pt-6 secao-empresasocial">
+      <div class="container d-flex flex-column flex-md-row align-items-center">
+        <div class="col-md-4 d-flex justify-content-center">
+          <img src="img/tenis 2.jpg" class="rounded-pill shadow" alt="Tênis rosa" width="250" height="300"
+            loading="lazy">
+        </div>
+        <div class="col-md-7 ms-md-5 mt-4 mt-md-0">
+          <h2>Nossa proposta</h2>
+          <p class="p-2">Muito além do estilo: nossos tênis são confortáveis, sustentáveis e feitos para quem quer estar
+            na moda sem abrir mão do bem-estar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section id="galeria">
+      <h2 class="text-center pt-5">Coleção em Destaque</h2>
+      <div class="container p-3 mt-3 fundo-galeria">
+        <div class="row justify-content-md-center g-4">
+          <div class="col-md-4">
+            <img src="img/tenis 3.jpg" class="img-fluid rounded-5 shadow" alt="Tênis rosa 1" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/tenis 7.jpg" class="img-fluid rounded-5 shadow" alt="Tênis rosa 2" loading="lazy">
+          </div>
+          <div class="col-md-4">
+            <img src="img/tenis 4.avif" class="img-fluid rounded-5 shadow" alt="Tênis rosa 3" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+      <div class="container p-5 d-flex justify-content-center">
+        <div class="col-md-8 col-lg-10 rounded-5 formulario">
+          <h2 class="mb-3 text-center">Fale com a gente 💌</h2>
+          <form>
+            <div class="form-group mb-3">
+              <label for="nome">Nome</label>
+              <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
+                placeholder="Digite seu nome completo">
             </div>
-            
-        </nav>
-       
-    </header>
-
-
-    <main class="container my-5">
-
-        <section id="inicio" class="my-5">
-            <div class="inicio-fundo d-flex justify-content-between align-items-center">
-                <div class="esquerda-conteudo">
-                    <h1 class="display-4 text-white fst-italic fw-bold">Boas-vindas a</h1>
-                    <img src="img/logo-2-1280-620.png" class="mb-3" 
-                        width="563" height="278" loading="lazy">
-                    <a href="#empresasocial"
-                        class="btn btn-primary btn-lg botao-inicio fw-semibold">Quero
-                        conhecer!</a>
-                </div>
-                <img src="img/tema-planeta-1280-1280.png" 
-                alt="A imagem apresenta o símbolo de Sustentabilidade" 
-                title="Sustentabilidade - CC0 Domínio Público" 
-                class="img-fluid img-inicio">
-
-              </div>
-        </section>
-
-        <section id="empresasocial" class="my-5 pt-6 secao-empresasocial">
-            <div class="container d-flex align-items-center ">
-                <div class="col-4 d-flex justify-content-center">
-                    <img src="img/produto-720-900.png" class="rounded-pill" alt="" width="273" height="331" loading="lazy">
-                </div>
-                <div class="col-5">
-                    <h2>Nossa Proposta de Valor</h2>
-                    <p class="p-2">Um negócio social inovador. A proposta é simples, mas impactante: a cada par de tênis vendido, uma árvore deverá ser plantada.</p>
-                </div>
+            <div class="form-group mb-3">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
+                placeholder="Digite seu email">
             </div>
-        </section>
-
-        <section id="galeria">
-            <h2 class="text-center pt-5">Galeria</h2>
-            <div class="container p-3 mt-3 fundo-galeria ">
-
-                <div class="row justify-content-md-center">
-                    <div class="col-md-4">
-                        <img src="img/galeria-1.jpg"
-                            class="img-fluid rounded-5" loading="lazy">
-                    </div>
-                    <div class="col-md-4">
-                        <img src="img/galeria-2.jpg" 
-                            class="img-fluid rounded-5" loading="lazy">
-                    </div>
-                </div>
-                <div class="row mt-4  justify-content-md-center">
-                    <div class="col-md-4">
-                        <img src="img/galeria-3.jpg" 
-                            class="img-fluid rounded-5" loading="lazy">
-                    </div>
-                    <div class="col-md-4">
-                        <img src="img/galeria-4.jpg"
-                            class="img-fluid rounded-5" loading="lazy">
-                    </div>
-                </div>
-             </div>
-        </section>
-
-        <section id="contato">
-            <div class="container p-5 d-flex justify-content-center">
-                <div class="col-md-8 col-lg-10 rounded-5 formulario"> <!-- Caixa do formulário com 60% de largura -->
-                    <h2 class="mb-3">Entre em contato</h2>
-                    <form>
-                        <div class="form-group mb-3">
-                            <label for="nome">Nome</label>
-                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1"
-                                placeholder="Digite seu nome completo">
-                        </div>
-                        <div class="form-group mb-3">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1"
-                                placeholder="Digite seu email">
-                        </div>
-                        <div class="form-group mb-3">
-                            <label for="mensagem">Mensagem</label>
-                            <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
-                                placeholder="Escreva sua mensagem"></textarea>
-                        </div>
-                        <div class="d-grid gap-2">
-                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">Enviar
-                                mensagem</button>
-                        </div>
-                    </form>
-                </div>
+            <div class="form-group mb-3">
+              <label for="mensagem">Mensagem</label>
+              <textarea id="mensagem" name="mensagem" class="form-control rounded-4 mt-2" rows="4"
+                placeholder="Escreva sua mensagem"></textarea>
             </div>
-        </section>
-    </main>
-    <footer class="text-center p-3 fst-italic">
-        <p>Acesse nossas redes:</p>
-        <i class="bi bi-whatsapp"></i>
-        <i class="bi bi-instagram"></i>
-        <i class="bi bi-tiktok"></i>
-        <p class="mt-3">Desenvolvido por Murilo. Projeto fictício sem fins comerciais.</p>
-    </footer>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
-    <script src="script.js"></script>
-  
+            <div class="d-grid gap-2">
+              <button type="submit" class="btn btn-pink btn-lg rounded-pill">Enviar mensagem</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="text-center p-4 fst-italic">
+    <p>🌸 Siga-nos nas redes 🌸</p>
+    <i class="bi bi-instagram mx-2"></i>
+    <i class="bi bi-tiktok mx-2"></i>
+    <i class="bi bi-whatsapp mx-2"></i>
+    <p class="mt-3">Feito com 💖 por Deyse - Projeto fictício sem fins comerciais.</p>
+  </footer>
+
 </body>
-
 </html>
